@@ -6,3 +6,6 @@
 .config/htop/
 
 .pi/agent/sessions
+
+# Rex server launcher (tailnet IP + anonymous access, keep private)
+.config/rex/launchd-server.sh

@@ -1,0 +1,3 @@
+-- Rex configuration, migrated from tmux (~/.tmux.conf) and Ghostty (~/.config/ghostty/config).
+-- None of the source lines had a Rex counterpart, so no bindings are set here yet;
+-- Rex's defaults (including cmd+k for the session picker) stay in effect.
