@@ -96,3 +96,9 @@ if [ -e ~/.zshrc.local ]; then
 fi
 
 export PATH="$HOME/.local/bin:$PATH"
+
+# bun completions
+[ -s "/Users/hugoribeira/.bun/_bun" ] && source "/Users/hugoribeira/.bun/_bun"
+
+# Go binaries (go install)
+export PATH="$PATH:$HOME/go/bin"
