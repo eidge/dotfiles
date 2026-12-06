@@ -245,6 +245,11 @@ automatically-unhide-macos-hidden-apps = true
     run = ['move-node-to-workspace S']
 
 [[on-window-detected]]
+    if.app-id = 'com.superlogical.rex'
+    check-further-callbacks = true
+    run = ['move-node-to-workspace S']
+
+[[on-window-detected]]
     if.app-id = 'com.github.Electron'
     check-further-callbacks = true
     run = ['move-node-to-workspace F']
